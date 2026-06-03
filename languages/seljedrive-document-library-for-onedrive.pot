@@ -1,0 +1,201 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: seljeDrive Document Library for OneDrive 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-07 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Cascade\n"
+"X-Domain: seljedrive-document-library-for-onedrive\n"
+
+#: templates/admin-page.php
+msgid "Settings"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Donate"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Microsoft OAuth"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Client ID"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Client secret value"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Client secret value is missing. Paste the client secret value and click Save."
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Client secret value looks like a Secret ID. Use the client secret value instead."
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Enter a valid Client ID and client secret value, click Save, then connect."
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Save"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Status:"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Connected"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Not connected"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Connect Microsoft"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Disconnect"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Libraries"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "No libraries yet."
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Name"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Access"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Shortcode"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Edit"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Delete"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Edit Library"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Add Library"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Folder Share URL"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Public"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Logged-in users"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Specific roles"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Allowed roles"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Customization"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Allowed file extensions"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Update Library"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-sodl-rest.php
+msgid "Too many requests. Please try again later."
+msgstr ""
+
+#: templates/admin-page.php
+msgid "-FROM THE DEVELOPER-"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Developer webpage"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Documentation"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Other plugins"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "seljeDrive Document Library for Google Drive"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "selje Visitors Flags"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Other Software"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Skriveline - your notetaking app"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "sTimeFlow - your forensic timeline generator"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Contact"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Discord"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Visit our vacation homes"
+msgstr ""
+
+#: templates/admin-page.php
+msgid "Sansel Rental - your vacation homes in Norway and Spain"
+msgstr ""
+
+#: includes/class-sodl-admin.php
+msgid "Documentation file not found."
+msgstr ""

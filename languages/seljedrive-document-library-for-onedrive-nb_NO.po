@@ -1,0 +1,156 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: seljeDrive Document Library for OneDrive 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-07 00:00+0000\n"
+"PO-Revision-Date: 2026-06-03 09:25+0200\n"
+"Last-Translator: Tormod Seljenes <tormod@seljenes.no>\n"
+"Language-Team: Norwegian Bokmål\n"
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.8\n"
+"X-Domain: seljeDrive-Document-Library-for-OneDrive\n"
+
+msgid "Settings"
+msgstr "Innstillinger"
+
+msgid "Donate"
+msgstr "Doner"
+
+msgid "Microsoft OAuth"
+msgstr "Microsoft OAuth"
+
+msgid "Client ID"
+msgstr "Client ID"
+
+msgid "Client secret value"
+msgstr "Client secret value"
+
+msgid "Client secret value is missing. Paste the client secret value and click Save."
+msgstr "Klienthemmelighet (verdi) mangler. Lim inn klienthemmelighetens verdi og klikk Lagre."
+
+msgid "Client secret value looks like a Secret ID. Use the client secret value instead."
+msgstr "Klienthemmelighet (verdi) ser ut som en Secret ID. Bruk klienthemmelighetens verdi i stedet."
+
+msgid "Enter a valid Client ID and client secret value, click Save, then connect."
+msgstr "Skriv inn en gyldig klient-ID og klienthemmelighetens verdi, klikk Lagre og koble deretter til."
+
+msgid "Save"
+msgstr "Lagre"
+
+msgid "Status:"
+msgstr "Status:"
+
+msgid "Connected"
+msgstr "Tilkoblet"
+
+msgid "Not connected"
+msgstr "Ikke tilkoblet"
+
+msgid "Connect Microsoft"
+msgstr "Koble til Microsoft"
+
+msgid "Disconnect"
+msgstr "Koble fra"
+
+msgid "Libraries"
+msgstr "Biblioteker"
+
+msgid "No libraries yet."
+msgstr "Ingen biblioteker ennå."
+
+msgid "Name"
+msgstr "Navn"
+
+msgid "Access"
+msgstr "Tilgang"
+
+msgid "Shortcode"
+msgstr "Kortkode"
+
+msgid "Edit"
+msgstr "Rediger"
+
+msgid "Delete"
+msgstr "Slett"
+
+msgid "Edit Library"
+msgstr "Rediger bibliotek"
+
+msgid "Add Library"
+msgstr "Legg til bibliotek"
+
+msgid "Folder Share URL"
+msgstr "Delelenke til mappe"
+
+msgid "Public"
+msgstr "Offentlig"
+
+msgid "Logged-in users"
+msgstr "Innloggede brukere"
+
+msgid "Specific roles"
+msgstr "Spesifikke roller"
+
+msgid "Allowed roles"
+msgstr "Tillatte roller"
+
+msgid "Customization"
+msgstr "Tilpasning"
+
+msgid "Allowed file extensions"
+msgstr "Tillatte filendelser"
+
+msgid "Update Library"
+msgstr "Oppdater bibliotek"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Too many requests. Please try again later."
+msgstr "For mange forespørsler. Prøv igjen senere."
+
+msgid "-FROM THE DEVELOPER-"
+msgstr "-FRA UTVIKLEREN-"
+
+msgid "Developer webpage"
+msgstr "Utviklerens nettside"
+
+msgid "Documentation"
+msgstr "Dokumentasjon"
+
+msgid "Other plugins"
+msgstr "Andre tillegg"
+
+msgid "seljeDrive Document Library for Google Drive"
+msgstr "seljeDrive dokumentbibliotek for Google Disk"
+
+msgid "selje Visitors Flags"
+msgstr "selje Visitors Flags"
+
+msgid "Other Software"
+msgstr "Annen programvare"
+
+msgid "Skriveline - your notetaking app"
+msgstr "Skriveline – notatappen din"
+
+msgid "sTimeFlow - your forensic timeline generator"
+msgstr "sTimeFlow – din rettsmedisinske tidslinjemaker"
+
+msgid "Contact"
+msgstr "Kontakt"
+
+msgid "Discord"
+msgstr "Discord"
+
+msgid "Visit our vacation homes"
+msgstr "Besøk våre feriehus"
+
+msgid "Sansel Rental - your vacation homes in Norway and Spain"
+msgstr "Sansel Rental – dine feriehus i Norge og Spania"
+
+msgid "Documentation file not found."
+msgstr "Dokumentasjonsfil ikke funnet."

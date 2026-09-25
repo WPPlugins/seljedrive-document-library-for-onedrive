@@ -2,9 +2,9 @@
 Contributors: Seljenes
 Tags: onedrive, microsoft, documents, library, shortcode
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -235,6 +235,17 @@ Where do I find `YOUR_LIBRARY_ID`?
 
 == Changelog ==
 
+= 1.0.1 =
+
+- Tested up to WordPress 7.1
+- Fixed REST rate limiting: the per-visitor limit (60 requests per minute) now uses a fixed one-minute window, so visitors who browse steadily are no longer locked out
+- Removed a redundant uninstall hook registration (cleanup is handled by uninstall.php)
+- Donate button in the admin header now uses a more visible warm orange colour with better text contrast
+- Added Leagues 4 Friends to the Other software section and reordered it (Leagues 4 Friends, sTimeFlow, skrivline)
+- Added a seljeSoft link under Contact in the admin sidebar
+- Renamed translation files to match the plugin text domain and updated Norwegian translations
+- Plugin URI now points to the plugin's WordPress.org page
+
 = 1.0.0 =
 
 - Added hover tooltips (title attributes) and inline descriptions to all settings fields for better discoverability.
@@ -278,3 +289,9 @@ Where do I find `YOUR_LIBRARY_ID`?
 = 0.5.0 =
 
 - Initial public release.
+
+== Upgrade Notice ==
+
+= 1.0.1 =
+
+WordPress 7.1 compatibility, a fix for visitors being incorrectly rate limited while browsing a library, and admin sidebar updates. No database changes required.

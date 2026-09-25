@@ -371,16 +371,21 @@ $sodl_readme_kses = [
           </li>
         </ul>
 
-        <h4 class="svf-sidebar-heading"><?php echo esc_html__('Other Software', 'seljedrive-document-library-for-onedrive'); ?></h4>
+        <h4 class="svf-sidebar-heading"><?php echo esc_html__('Other software', 'seljedrive-document-library-for-onedrive'); ?></h4>
         <ul class="svf-doc-links">
           <li>
-            <a href="https://skrivline.com" target="_blank" rel="noopener noreferrer">
-              <?php echo esc_html__('Skriveline - your notetaking app', 'seljedrive-document-library-for-onedrive'); ?>
+            <a href="https://play.google.com/store/apps/details?id=no.league4friends.app" target="_blank" rel="noopener noreferrer">
+              <?php echo esc_html__('Leagues 4 Friends - Run any league or tournament with your friends or foes', 'seljedrive-document-library-for-onedrive'); ?>
             </a>
           </li>
           <li>
             <a href="https://stimeflow.org" target="_blank" rel="noopener noreferrer">
               <?php echo esc_html__('sTimeFlow - your forensic timeline generator', 'seljedrive-document-library-for-onedrive'); ?>
+            </a>
+          </li>
+          <li>
+            <a href="https://skrivline.com" target="_blank" rel="noopener noreferrer">
+              <?php echo esc_html__('skrivline - your notetaking app', 'seljedrive-document-library-for-onedrive'); ?>
             </a>
           </li>
         </ul>
@@ -390,6 +395,11 @@ $sodl_readme_kses = [
           <li>
             <a href="https://discord.gg/CAdgskTt6Q" target="_blank" rel="noopener noreferrer">
               <?php echo esc_html__('Discord', 'seljedrive-document-library-for-onedrive'); ?>
+            </a>
+          </li>
+          <li>
+            <a href="https://seljenes.no" target="_blank" rel="noopener noreferrer">
+              <?php echo esc_html__('seljeSoft', 'seljedrive-document-library-for-onedrive'); ?>
             </a>
           </li>
         </ul>

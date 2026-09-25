@@ -69,15 +69,25 @@ final class SODL_Rest
             return true;
         }
         $key = 'sodl_rl_' . md5($ip);
-        $count = (int)get_transient($key);
-        if ($count >= 60) {
+        $now = time();
+
+        // Fixed one-minute window: the expiry must not be extended on every request,
+        // otherwise steady browsing would never reset the counter.
+        $window = get_transient($key);
+        if (!is_array($window) || !isset($window['start'], $window['count']) || (int)$window['start'] + MINUTE_IN_SECONDS <= $now) {
+            $window = ['start' => $now, 'count' => 0];
+        }
+
+        if ((int)$window['count'] >= 60) {
             return new WP_Error(
                 'rate_limit_exceeded',
                 __('Too many requests. Please try again later.', 'seljedrive-document-library-for-onedrive'),
                 ['status' => 429]
             );
         }
-        set_transient($key, $count + 1, MINUTE_IN_SECONDS);
+
+        $window['count'] = (int)$window['count'] + 1;
+        set_transient($key, $window, max(1, (int)$window['start'] + MINUTE_IN_SECONDS - $now));
         return true;
     }
 

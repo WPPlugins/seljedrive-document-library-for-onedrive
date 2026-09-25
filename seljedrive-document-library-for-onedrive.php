@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name: seljeDrive Document Library for OneDrive
- * Plugin URI: https://wordpress.org/plugins/
+ * Plugin URI: https://wordpress.org/plugins/seljedrive-document-library-for-onedrive/
  * Description: Displays a OneDrive Personal folder (shared link) as an explorer-style document library via shortcode.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Text Domain: seljedrive-document-library-for-onedrive
  * Domain Path: /languages
  * License: GPLv2 or later
@@ -16,21 +16,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-if (!function_exists('sodl_uninstall_cleanup')) {
-    function sodl_uninstall_cleanup(): void
-    {
-        delete_option('sodl_client_id');
-        delete_option('sodl_client_secret');
-        delete_option('sodl_token');
-        delete_option('sodl_libraries');
-
-        delete_transient('sodl_oauth_state');
-    }
-}
-
-register_uninstall_hook(__FILE__, 'sodl_uninstall_cleanup');
-
-define('SODL_PLUGIN_VERSION', '1.0.0');
+define('SODL_PLUGIN_VERSION', '1.0.1');
 define('SODL_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('SODL_PLUGIN_URL', plugin_dir_url(__FILE__));
 define('SODL_DONATION_URL', 'https://buy.stripe.com/28EbJ1aRyfwp3tncUWbQY0h');

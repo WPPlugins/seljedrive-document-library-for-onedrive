@@ -494,7 +494,7 @@ msgid ""
 msgstr ""
 
 #: templates/admin-page.php:383
-msgid "sTimeFlow - your forensic timeline generator"
+msgid "sTimeFlow - timeline builder"
 msgstr ""
 
 #: templates/admin-page.php:388

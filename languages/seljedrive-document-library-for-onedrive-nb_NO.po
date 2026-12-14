@@ -4,7 +4,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-25 22:01+0200\n"
 "PO-Revision-Date: 2026-09-25 22:15+0200\n"
-"Last-Translator: Tormod Seljenes <tormod@seljenes.no>\n"
+"Last-Translator: Tormod Seljenes <seljesoft@seljenes.no>\n"
 "Language-Team: Norwegian Bokmål\n"
 "Language: nb_NO\n"
 "MIME-Version: 1.0\n"
@@ -558,8 +558,8 @@ msgstr ""
 "konkurrer med venner og fiender"
 
 #: templates/admin-page.php:383
-msgid "sTimeFlow - your forensic timeline generator"
-msgstr "sTimeFlow – din rettsmedisinske tidslinjemaker"
+msgid "sTimeFlow - timeline builder"
+msgstr "sTimeFlow – tidslinjeverktøy"
 
 #: templates/admin-page.php:388
 msgid "skrivline - your notetaking app"

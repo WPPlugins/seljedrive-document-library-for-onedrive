@@ -380,12 +380,7 @@ $sodl_readme_kses = [
           </li>
           <li>
             <a href="https://stimeflow.org" target="_blank" rel="noopener noreferrer">
-              <?php echo esc_html__('sTimeFlow - your forensic timeline generator', 'seljedrive-document-library-for-onedrive'); ?>
-            </a>
-          </li>
-          <li>
-            <a href="https://skrivline.com" target="_blank" rel="noopener noreferrer">
-              <?php echo esc_html__('skrivline - your notetaking app', 'seljedrive-document-library-for-onedrive'); ?>
+              <?php echo esc_html__('sTimeFlow - timeline builder', 'seljedrive-document-library-for-onedrive'); ?>
             </a>
           </li>
         </ul>

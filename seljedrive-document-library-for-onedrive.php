@@ -3,11 +3,11 @@
  * Plugin Name: seljeDrive Document Library for OneDrive
  * Plugin URI: https://wordpress.org/plugins/seljedrive-document-library-for-onedrive/
  * Description: Displays a OneDrive Personal folder (shared link) as an explorer-style document library via shortcode.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Text Domain: seljedrive-document-library-for-onedrive
  * Domain Path: /languages
- * License: GPLv2 or later
- * License URI: https://www.gnu.org/licenses/gpl-2.0.html
+ * License: MIT
+ * License URI: https://opensource.org/licenses/MIT
  * Author: Tormod Seljenes
  * Author URI: https://seljenes.no
  */
@@ -16,10 +16,10 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('SODL_PLUGIN_VERSION', '1.0.1');
+define('SODL_PLUGIN_VERSION', '1.0.2');
 define('SODL_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('SODL_PLUGIN_URL', plugin_dir_url(__FILE__));
-define('SODL_DONATION_URL', 'https://buy.stripe.com/28EbJ1aRyfwp3tncUWbQY0h');
+define('SODL_DONATION_URL', 'https://buymeacoffee.com/seljesoft');
 define('SODL_OPTIONS_CLIENT_ID', 'sodl_client_id');
 define('SODL_OPTIONS_CLIENT_SECRET', 'sodl_client_secret');
 define('SODL_OPTIONS_TOKEN', 'sodl_token');
